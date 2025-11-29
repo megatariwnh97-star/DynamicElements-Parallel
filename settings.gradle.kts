@@ -1,0 +1,1 @@
+rootProject.name = "Scenario_checkout_POM"
