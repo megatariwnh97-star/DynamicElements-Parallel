@@ -3,8 +3,8 @@ package pages;
 import org.openqa.selenium.By;
 
 public class InventoryPage extends BasePage{
-    private By backpackAdd = By.id("add-to-cart-sauce-labs-backpack");
-    private By cart = By.className("shopping_cart_link");
+    private final By backpackAdd = By.id("add-to-cart-sauce-labs-backpack");
+    private final By cart = By.className("shopping_cart_link");
 
     public void AddBackPack(){
         click(backpackAdd);

@@ -16,7 +16,7 @@ public class CheckoutTest extends BaseTest {
         CompletePage Complete = new CompletePage();
 
         login.setLoginButton("standard_user", "secret_sauce");
-        inventory.AddBackPack();;
+        inventory.AddBackPack();
         inventory.cart();
         cart.setCheckout();
         info.Information("Mega", "Handani", "44416");
